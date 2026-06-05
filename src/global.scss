@@ -1,0 +1,166 @@
+@import "@ionic/angular/css/core.css";
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/display.css";
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+
+* { box-sizing: border-box; }
+
+ion-content { --background: #f5f7fb; }
+
+.mobile-shell {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.auth-wrap {
+  min-height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.auth-card,
+.soft-card {
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(16,24,40,.10);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 390px;
+  padding: 30px;
+  text-align: center;
+}
+
+.logo-circle {
+  width: 78px;
+  height: 78px;
+  border-radius: 24px;
+  margin: 0 auto 12px;
+  display: grid;
+  place-items: center;
+  font-size: 40px;
+  background: #f0eaff;
+}
+
+.big-title {
+  color: var(--ion-color-primary);
+  font-size: 34px;
+  line-height: 1.05;
+  margin: 8px 0 20px;
+  font-weight: 900;
+}
+
+.input-box {
+  margin-top: 12px;
+  --background: #fff;
+  --border-radius: 14px;
+  --border-color: #d0d5dd;
+  --highlight-color-focused: var(--ion-color-primary);
+  border: 1px solid #d0d5dd;
+  border-radius: 14px;
+}
+
+.primary-btn {
+  margin-top: 18px;
+  --border-radius: 14px;
+  min-height: 48px;
+  font-weight: 800;
+}
+
+.message {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.message.error { background: #fff1f3; color: #d92d20; }
+.message.ok { background: #ecfdf3; color: #079455; }
+
+.card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 18px;
+  margin-top: 14px;
+  box-shadow: 0 6px 18px rgba(16,24,40,.08);
+}
+
+.metric {
+  border-left: 5px solid var(--ion-color-primary);
+}
+
+.metric.success { border-left-color: #079455; }
+.metric.danger { border-left-color: #d92d20; }
+
+.metric h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+
+.metric h2 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 900;
+}
+
+.balance {
+  text-align: center;
+}
+
+.balance h1 {
+  color: var(--ion-color-primary);
+  font-size: 32px;
+  font-weight: 900;
+  margin: 8px 0 0;
+}
+
+.progress {
+  height: 12px;
+  background: #e5e7eb;
+  border-radius: 99px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.progress > div {
+  height: 100%;
+  background: #079455;
+  border-radius: 99px;
+}
+
+.quick-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.quick-grid ion-button {
+  min-height: 58px;
+  --border-radius: 14px;
+}
+
+.list-card ion-item {
+  --background: transparent;
+}
+
+.badge-paid { color: #079455; font-weight: 800; }
+.badge-pending { color: #f79009; font-weight: 800; }
+.badge-expired { color: #d92d20; font-weight: 800; }
+
+.bottom-tabs {
+  --background: #fff;
+  border-radius: 22px 22px 0 0;
+  box-shadow: 0 -8px 24px rgba(16,24,40,.10);
+}
+
+.center { text-align: center; }

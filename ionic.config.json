@@ -1,0 +1,7 @@
+{
+  "name": "FinanzasPersonales",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
